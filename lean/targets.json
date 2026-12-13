@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-222108-C297-TileableLengthsOfHeightSevenRectangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a11b9c87ed5f592504aa304d0abc307890498c380c42a03af2e4c72a15dcef9a",
+      "source": {
+        "revision": "59e28097fe7e466f0b36cc60dc15697aee0f9e4d",
+        "path": "README.md",
+        "sha256": "1d25550df162ad6bcd2e707d22690c4cac68473d897504cc8936d5a60b1ddc47",
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.1, the two attainable-length semigroups, page 2",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For height $7$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $6,10,13$. Allowing size $7$ as well gives exactly the nonnegative combinations of $6,7,10$.",
+          "title": "Tileable lengths of height seven rectangles",
+          "value": "The paired semigroup equalities characterize both allowed alphabets for every width."
+        },
+        "zh": {
+          "statement": "高度为 $7$ 时，允许边长 $\\{2,3,5\\}$ 所得长度恰为 $6,10,13$ 的非负整数线性组合。再允许边长 $7$ 时，所得长度恰为 $6,7,10$ 的非负整数线性组合。",
+          "title": "高度为七的矩形的可铺砌长度",
+          "value": "两个半群等式分别刻画两组允许边长在所有宽度上的铺砌。"
+        }
+      }
+    }
+  }
 }
