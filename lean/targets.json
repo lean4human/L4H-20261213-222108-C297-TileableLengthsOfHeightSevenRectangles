@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a11b9c87ed5f592504aa304d0abc307890498c380c42a03af2e4c72a15dcef9a",
-      "source": {
-        "revision": "59e28097fe7e466f0b36cc60dc15697aee0f9e4d",
-        "path": "README.md",
-        "sha256": "1d25550df162ad6bcd2e707d22690c4cac68473d897504cc8936d5a60b1ddc47",
-        "authors": [
-          "Omer Tal"
-        ],
-        "locator": "Section 2.1, the two attainable-length semigroups, page 2",
-        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
-      },
       "reading": {
         "en": {
           "statement": "For height $7$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $6,10,13$. Allowing size $7$ as well gives exactly the nonnegative combinations of $6,7,10$.",
@@ -35,7 +23,43 @@
           "title": "高度为七的矩形的可铺砌长度",
           "value": "两个半群等式分别刻画两组允许边长在所有宽度上的铺砌。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Length zero includes the empty tiling. The new generator seven is realized by one full-height tile.",
+        "correspondence": {
+          "conclusion": "For height $7$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $6,10,13$. Allowing size $7$ as well gives exactly the nonnegative combinations of $6,7,10$.",
+          "correspondence": "The paired semigroup equalities characterize both allowed alphabets for every width.",
+          "definitions": "A tiling is a finite set of axis-parallel squares with integer side lengths, contained in the rectangle. Each point of the half-open rectangle belongs to exactly one half-open square. The model allows real corner coordinates. Along any horizontal or vertical line avoiding tile vertices, successive tile widths or heights are integers, so the relevant tile coordinates are integers.",
+          "hypotheses": "Dimensions and allowed side lengths use the bounds written in the proposition.",
+          "reviewer": "site-review-wHmW8eNmu49pxDCdex7jaSJzpI2ZAT5ION9MvQi9gzA",
+          "scope": "Section 2.1, the two attainable-length semigroups, page 2",
+          "source_statement": "$L_{7}(\\{2,3,5\\})=\\langle 6,10,13\\rangle\\qquad\\text{and}\\qquad L_{7}(\\{2,3,5,7\\})=\\langle 6,7,10\\rangle.$"
+        },
+        "dependencies": "Lean natural and real arithmetic, Mathlib finite sets, and the tile coverage definitions in the file.",
+        "domains": "Natural-number dimensions and side lengths, real corner coordinates, and finite tilings.",
+        "evidence": {
+          "audit_sha256": "9d36542a327c840e94af24c0a0ff487fda01a814a0c797ebd7a673e4833d7d0a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f21b3d9fccf8b7c35e2d566570b98a4a171dfc4890f34e7429ed9340c3607c11"
+        },
+        "nonvacuity": "A height-seven strip of length six is assembled from height-three and height-four strips.",
+        "preparer": "site-publication-59e28097fe7e466f0b36cc60dc15697aee0f9e4d",
+        "reviewer": "site-review-wHmW8eNmu49pxDCdex7jaSJzpI2ZAT5ION9MvQi9gzA",
+        "source_sha256": "1d25550df162ad6bcd2e707d22690c4cac68473d897504cc8936d5a60b1ddc47",
+        "target_digest": "a11b9c87ed5f592504aa304d0abc307890498c380c42a03af2e4c72a15dcef9a"
+      },
+      "source": {
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.1, the two attainable-length semigroups, page 2",
+        "path": "README.md",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026.",
+        "revision": "59e28097fe7e466f0b36cc60dc15697aee0f9e4d",
+        "sha256": "1d25550df162ad6bcd2e707d22690c4cac68473d897504cc8936d5a60b1ddc47"
+      },
+      "state": "ready",
+      "target_digest": "a11b9c87ed5f592504aa304d0abc307890498c380c42a03af2e4c72a15dcef9a"
     }
   }
 }

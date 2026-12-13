@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "宽零由空铺砌见证，两侧均允许空和。宽一不在任一半群。",
+      "clause": "source-claim",
+      "conclusion": "正确给出六、十、十三和六、七、十两组生成元，并要求每个方向的蕴含。",
+      "definitions": "半开铺砌和同高拼接定义一致。第二组在第一组二、三、五的基础上加入七。",
+      "dependencies": "用奇方块的投影与标记行计数作必要性论证，并以同高拼接证明充分性。",
+      "hypotheses": "高度固定为七。七方块跨满高度，所以可沿其两个竖边从其余方块分离。",
+      "nonvacuity": "七乘六可堆叠高二与高三的条带。其余底块由图1及单个七方块核对。",
+      "quantifiers": "对所有自然数宽度量化，两种允许边长集合分别给出自然数系数的等价式。",
+      "scope_and_credit": "等式及证明来自固定稿第2点1节。若干底块也出现于二〇二三论文图1。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f21b3d9fccf8b7c35e2d566570b98a4a171dfc4890f34e7429ed9340c3607c11",
+  "repository": "lean4human/L4H-20261213-222108-C297-TileableLengthsOfHeightSevenRectangles",
+  "reviewer_operation": "site-review-wHmW8eNmu49pxDCdex7jaSJzpI2ZAT5ION9MvQi9gzA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第2至3页用奇数方块投影和标记行推出五方块数为偶数。奇宽时至少有两个五方块。七方块跨满高度，可从两侧切开。宽零至四十五的成员逐项复算一致。 已逐项核对固定版和 Lean 的量词、边界、覆盖及引用。",
+  "source_digest": "1d25550df162ad6bcd2e707d22690c4cac68473d897504cc8936d5a60b1ddc47",
+  "target_id": "proposition"
+}
